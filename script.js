@@ -81,7 +81,7 @@ document.addEventListener('DOMContentLoaded', () => {
         };
 
         // Open connection
-        xhr.open('POST', '/upload', true);
+        xhr.open('POST', 'http://localhost:3000/upload', true);
 
         // Set header for filename (since we are sending raw binary)
         xhr.setRequestHeader('X-File-Name', file.name);
