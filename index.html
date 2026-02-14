@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamFile - Secure Upload</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>StreamFile</h1>
+            <p>Secure, High-Speed File Uploads</p>
+        </header>
+
+        <main>
+            <div id="drop-zone" class="drop-zone">
+                <div class="icon-container">
+                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="17 8 12 3 7 8"></polyline>
+                        <line x1="12" y1="3" x2="12" y2="15"></line>
+                    </svg>
+                </div>
+                <h3>Drag & Drop your file here</h3>
+                <p>or</p>
+                <input type="file" id="file-input" hidden>
+                <button id="browse-btn" class="btn primary">Browse Files</button>
+            </div>
+
+            <div id="upload-progress" class="upload-progress hidden">
+                <div class="file-info">
+                    <span id="file-name">filename.zip</span>
+                    <span id="upload-percentage">0%</span>
+                </div>
+                <div class="progress-bar-container">
+                    <div id="progress-bar" class="progress-bar"></div>
+                </div>
+                <div class="status-text" id="status-text">Uploading...</div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 StreamFile. Built with Vanilla JS & Node.js.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
